@@ -5,28 +5,28 @@ const products = [
     id: 1, 
     name: "Hourglass Black Dress", 
     price: "€49.99", 
-    image: "/img2.jpeg",
+    image: "/image2.jpeg",
     soldOut: false 
   },
   { 
     id: 2, 
     name: "Viny Black Dress", 
     price: "€49.99", 
-    image: "/img3.jpeg",
+    image: "/image3.jpeg",
     soldOut: true 
   },
   { 
     id: 3, 
     name: "Black Aura Skirt", 
     price: "€49.99", 
-    image: "/img4.jpeg",
+    image: "/image4.jpeg",
     soldOut: false 
   },
   { 
     id: 4, 
     name: "Black Slip Dress", 
     price: "€49.99", 
-    image: "/img5.jpeg",
+    image: "/image5.jpeg",
     soldOut: true 
   },
 ];

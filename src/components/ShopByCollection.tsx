@@ -1,17 +1,17 @@
 const collections = [
   {
     id: 1,
-    image: "/img2.jpeg",
+    image: "/image2.jpeg",
     alt: "Collection 1"
   },
   {
     id: 2,
-    image: "/img4.jpeg",
+    image: "/image4.jpeg",
     alt: "Collection 2"
   },
   {
     id: 3,
-    image: "/img5.jpeg",
+    image: "/image5.jpeg",
     alt: "Collection 3"
   }
 ];

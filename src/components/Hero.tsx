@@ -2,7 +2,7 @@ export default function Hero() {
   return (
     <div className="relative h-[65vh] md:h-[85vh] w-full bg-gray-100 overflow-hidden">
       <img 
-        src="/img3.jpeg" 
+        src="/image3.jpeg" 
         alt="Browse our latest collection" 
         className="w-full h-full object-cover object-[50%_25%]"
       />
