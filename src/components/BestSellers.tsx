@@ -1,32 +1,36 @@
 import { useCart } from '../context/CartContext';
+import image2 from '../assets/images/image2.jpeg';
+import image3 from '../assets/images/image3.jpeg';
+import image4 from '../assets/images/image4.jpeg';
+import image5 from '../assets/images/image5.jpeg';
 
 const products = [
   { 
     id: 1, 
     name: "Hourglass Black Dress", 
     price: "€49.99", 
-    image: "/image2.jpeg",
+    image: image2,
     soldOut: false 
   },
   { 
     id: 2, 
     name: "Viny Black Dress", 
     price: "€49.99", 
-    image: "/image3.jpeg",
+    image: image3,
     soldOut: true 
   },
   { 
     id: 3, 
     name: "Black Aura Skirt", 
     price: "€49.99", 
-    image: "/image4.jpeg",
+    image: image4,
     soldOut: false 
   },
   { 
     id: 4, 
     name: "Black Slip Dress", 
     price: "€49.99", 
-    image: "/image5.jpeg",
+    image: image5,
     soldOut: true 
   },
 ];

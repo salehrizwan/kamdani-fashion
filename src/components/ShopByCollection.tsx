@@ -1,17 +1,21 @@
+import image2 from '../assets/images/image2.jpeg';
+import image4 from '../assets/images/image4.jpeg';
+import image5 from '../assets/images/image5.jpeg';
+
 const collections = [
   {
     id: 1,
-    image: "/image2.jpeg",
+    image: image2,
     alt: "Collection 1"
   },
   {
     id: 2,
-    image: "/image4.jpeg",
+    image: image4,
     alt: "Collection 2"
   },
   {
     id: 3,
-    image: "/image5.jpeg",
+    image: image5,
     alt: "Collection 3"
   }
 ];
