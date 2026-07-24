@@ -1,12 +1,9 @@
-import image4 from "../assets/images/image4.jpeg";
-import image5 from "../assets/images/image5.jpeg";
-
 export default function SplitBanners() {
   return (
     <section className="grid grid-cols-1 md:grid-cols-2">
       <div className="relative h-[50vh] md:h-[70vh] bg-gray-100 overflow-hidden group cursor-pointer">
         <img 
-          src={image4} 
+          src="/images/image4.jpeg" 
           alt="New arrivals"
           className="w-full h-full object-cover object-[50%_30%] group-hover:scale-105 transition-transform duration-1000 ease-out" 
         />
@@ -19,7 +16,7 @@ export default function SplitBanners() {
       
       <div className="relative h-[50vh] md:h-[70vh] bg-gray-100 overflow-hidden group cursor-pointer">
         <img 
-          src={image5} 
+          src="/images/image5.jpeg" 
           alt="Bestsellers"
           className="w-full h-full object-cover object-[50%_30%] group-hover:scale-105 transition-transform duration-1000 ease-out" 
         />

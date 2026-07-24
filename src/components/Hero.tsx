@@ -1,10 +1,8 @@
-import image3 from "../assets/images/image3.jpeg";
-
 export default function Hero() {
   return (
     <div className="relative h-[65vh] md:h-[85vh] w-full bg-gray-100 overflow-hidden">
       <img 
-        src={image3} 
+        src="/images/image3.jpeg" 
         alt="Browse our latest collection" 
         className="w-full h-full object-cover object-[50%_25%]"
       />
